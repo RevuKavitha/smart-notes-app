@@ -1,0 +1,5 @@
+title,content,tags,favorite
+React Hooks Basics,"useState stores component state, and useEffect runs side effects after render.","react,frontend,revision",true
+MongoDB Indexing,"Indexes improve query speed; use compound indexes for multi-field filters.","mongodb,database,performance",false
+Node Event Loop,"The event loop handles async tasks in phases like timers, poll, and check.","nodejs,backend,interview",false
+System Design Caching,"Use cache-aside for read-heavy workloads and TTL to avoid stale data.","system-design,scalability,architecture",true

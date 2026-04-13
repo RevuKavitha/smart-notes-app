@@ -1,0 +1,6 @@
+title,content,tags,favorite
+Meeting Dump,"Random notes from 10:30 AM sync: ''API slow??'' - maybe cache issue. Action items: check Redis hit ratio, review /notes latency, follow up with DevOps by EOD.",meeting, false
+Raw Error Log,"[2026-03-30 09:14:22] ERROR: MongoNetworkTimeoutError at /api/notes | retry=3 | host=cluster0-shard-00-01 | traceId=ab12-xy99",logs,false
+Transcript Snippet,"Speaker A: we should migrate this later. Speaker B: no timeline yet. Speaker C: ''just make sure imports do not fail on malformed rows''.",transcript,false
+JSON Style Text,"{""source"":""mobile-app"",""event"":""sync_failed"",""payload"":{""code"":503,""reason"":""Service Unavailable""}}",raw-data,true
+Mixed Content,"todo: finish docs; links: https://example.com/spec ; pseudo: if(x>10){alert('high')} ; unicode-like text removed for compatibility",scratchpad,false

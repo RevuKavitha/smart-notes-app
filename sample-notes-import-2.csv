@@ -1,0 +1,6 @@
+title,content,tags,favorite
+JavaScript Closures,"A closure allows a function to access variables from its outer scope even after the outer function returns.","javascript,core-concepts,revision",true
+HTTP Status Codes,"2xx means success, 4xx indicates client errors, and 5xx indicates server errors.","backend,api,networking",false
+Operating System Processes,"A process is an executing program with its own memory space; threads share memory within a process.","os,computer-science,exam",false
+Git Rebase vs Merge,"Use merge to preserve branch history; use rebase to keep linear history before pushing feature branches.","git,workflow,dev-tools",true
+SQL Joins,"INNER JOIN returns matched rows, LEFT JOIN keeps all left table rows and matched right rows.","sql,database,querying",false
